@@ -35,4 +35,4 @@ Contributions, corrections, suggestions, and ideas are welcome once the full rep
 
 ## Open Education
 
-Knowledge grows when it is shared. This project is guided by the belief that quality education should be free and accessible to all learners.
+Education should be free and open source our goal is simily to reach all students of Nepal who can access high quality maths content despite of their financial situatation and can access them for free. This project is guided by the belief and we will never look for building something from youtube to pulll you to some paid courses.
